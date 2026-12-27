@@ -9,24 +9,31 @@
     "hwid": "B84D20CA-6EE8-7318-A18B-345A605DE230",
     "status": "off"
   },
-    "HELLDIVERS-M2P8-T6N4-V9C1-Z7R5": {
+  "HELLDIVERS-M2P8-T6N4-V9C1-Z7R5": {
     "name": "helldiver",
     "hwid": "050B9CDE6CB1AE320F5E850E6CF8ADD89175E1E48A6AB87B1739C428FDE06E07",
     "status": "active"
-},
-    "HELLDIVERS-H3N5-M8P2-V4C7-T1R9": {
+  },
+  "HELLDIVERS-H3N5-M8P2-V4C7-T1R9": {
     "name": "robzi",
     "hwid": "611220DD-C1BE-D374-F206-04D9F583CBE9",
     "status": "off"
   },
-    "HELLDIVERS-J5B8-Q4W1-T9C6-Y2S7": {
+  "HELLDIVERS-J5B8-Q4W1-T9C6-Y2S7": {
     "name": "siberia",
     "hwid": "39F948089290312F6A177C3E6AD059E7EC7009E2A39AD147A8963D555AF7ACAA",
     "status": "active"
-},
-    "HELLDIVERS-G5J2-V9S4-M1K8-D6B3": {
+  },
+  "HELLDIVERS-G5J2-V9S4-M1K8-D6B3": {
     "name": "govnozad",
     "hwid": "",
     "status": "active"
-}
+  },
+  "HELLDIVERS-AT6U-C9LZ-TX9J-QPZU": {
+    "name": "owner-github",
+    "hwid": "36E8001B2E0898A60AF05DF9DBAFC945",
+    "status": "active",
+    "steamid": "76561199147829619",
+    "expires": "2027-12-27"
   }
+}
