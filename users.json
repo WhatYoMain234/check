@@ -1,33 +1,45 @@
 {
   "HELLDIVERS-K7X9-M2W4-P8Q1": {
-    "name": "Wishgs",
+    "name": "",
     "hwid": "581C4FA8E7A00C900939E9AAE3BC3F1AB6520845A8E16CF328F4061326FCC975",
-    "status": "off"
+    "status": "off",
+    "steamid": "",
+    "expires": "2027-12-27"
   },
   "HELLDIVERS-R5T3-V6Y8-H4N2": {
-    "name": "Dado",
+    "name": "",
     "hwid": "B84D20CA-6EE8-7318-A18B-345A605DE230",
-    "status": "off"
+    "status": "off",
+    "steamid": "",
+    "expires": "2027-12-27"
   },
   "HELLDIVERS-M2P8-T6N4-V9C1-Z7R5": {
     "name": "helldiver",
     "hwid": "050B9CDE6CB1AE320F5E850E6CF8ADD89175E1E48A6AB87B1739C428FDE06E07",
-    "status": "active"
+    "status": "active",
+    "steamid": "",
+    "expires": "2027-12-27"
   },
   "HELLDIVERS-H3N5-M8P2-V4C7-T1R9": {
-    "name": "robzi",
+    "name": "",
     "hwid": "611220DD-C1BE-D374-F206-04D9F583CBE9",
-    "status": "off"
+    "status": "off",
+    "steamid": "",
+    "expires": "2027-12-27"
   },
   "HELLDIVERS-J5B8-Q4W1-T9C6-Y2S7": {
-    "name": "siberia",
+    "name": "",
     "hwid": "39F948089290312F6A177C3E6AD059E7EC7009E2A39AD147A8963D555AF7ACAA",
-    "status": "active"
+    "status": "active",
+    "steamid": "",
+    "expires": "2027-12-27"
   },
   "HELLDIVERS-G5J2-V9S4-M1K8-D6B3": {
     "name": "govnozad",
     "hwid": "",
-    "status": "active"
+    "status": "active",
+    "steamid": "",
+    "expires": "2027-12-27"
   },
   "HELLDIVERS-AT6U-C9LZ-TX9J-QPZU": {
     "name": "owner-github",
